@@ -1,0 +1,7 @@
+# Redirect old URLs
+/home                   /                       301
+/portfolio              /gallery.html           301
+/artworks               /gallery.html           301
+
+# Admin panel passthrough (must be last)
+/admin/*                /admin/index.html       200

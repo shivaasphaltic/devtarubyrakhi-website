@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakhi Poddar — Contemporary Artist | Devtanu Arts, New Delhi</title>
+<meta name="description" content="Rakhi Poddar is an internationally acclaimed contemporary artist from New Delhi, India. Founder of Devtanu Arts. Specialising in Sufi, Spiritual, Portraiture, Equine and Floral art.">
+<meta name="keywords" content="Rakhi Poddar, Devtanu Arts, Contemporary Artist, Indian Artist, New Delhi Artist, Sufi Art, Spiritual Paintings, Portrait Artist, IIW She Inspires Award">
+<meta property="og:title" content="Rakhi Poddar — Contemporary Artist">
+<meta property="og:description" content="Internationally acclaimed artist from New Delhi. Award-winning works spanning Sufi, Spiritual, Portraiture, and Equine art.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devtarubyrakhi.netlify.app">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/seo.js" data-seo-file="home"></script>
+<style>
+/* ---- HOME HERO ---- */
+.hero {
+  height: 100vh; min-height: 600px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  margin-top: 70px; overflow: hidden;
+}
+.hero-left {
+  background: var(--cream);
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 5% 6% 5% 8%;
+}
+.hero-est {
+  font-family: var(--sans); font-size: 0.68rem;
+  letter-spacing: 5px; color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+.hero-name-main {
+  font-family: var(--serif);
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  font-weight: 700; letter-spacing: 5px; line-height: 1;
+  color: var(--black); display: block;
+}
+.hero-name-last {
+  font-family: var(--serif);
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  font-weight: 700; letter-spacing: 5px; line-height: 1;
+  color: var(--gold); display: block; margin-bottom: 1.5rem;
+}
+.hero-rule { width: 100%; height: 1.5px; background: var(--gold); margin: 1.5rem 0; }
+.hero-subtitle {
+  font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gray); margin-bottom: 0.4rem;
+}
+.hero-tags {
+  font-family: var(--serif); font-size: 1rem;
+  color: var(--charcoal); font-style: italic;
+  margin-bottom: 2rem;
+}
+.hero-stats {
+  display: flex; gap: 2rem; margin-bottom: 2.5rem;
+  border-top: 1px solid var(--light-gray);
+  padding-top: 1.5rem;
+}
+.stat-num {
+  font-family: var(--serif); font-size: 2rem;
+  font-weight: 700; color: var(--gold); display: block;
+}
+.stat-label {
+  font-size: 0.65rem; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--gray);
+}
+.hero-right {
+  position: relative; overflow: hidden;
+}
+.hero-right img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: top center;
+}
+/* ---- MARQUEE ---- */
+.marquee-bar {
+  background: var(--gold); padding: 12px 0; overflow: hidden; white-space: nowrap;
+}
+.marquee-text {
+  display: inline-block; animation: marquee 25s linear infinite;
+  font-family: var(--sans); font-size: 0.7rem;
+  letter-spacing: 4px; text-transform: uppercase; color: var(--white);
+}
+@keyframes marquee { 0% { transform: translateX(100vw); } 100% { transform: translateX(-100%); } }
+/* ---- ABOUT STRIP ---- */
+.about-strip {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; background: var(--white);
+  max-width: 100%; margin: 0;
+  padding: 0;
+}
+.about-strip-img { height: 500px; overflow: hidden; }
+.about-strip-img img { width: 100%; height: 100%; object-fit: cover; }
+.about-strip-text {
+  padding: 6% 7%; display: flex;
+  flex-direction: column; justify-content: center;
+  background: var(--white);
+}
+.about-strip-text p {
+  font-family: var(--serif); font-size: 1.1rem;
+  color: var(--charcoal); line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+/* ---- COLLECTIONS GRID ---- */
+.collections {
+  padding: 80px 5%;
+  max-width: 1400px; margin: 0 auto;
+}
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px; margin-top: 2.5rem;
+}
+.collection-card {
+  position: relative; overflow: hidden;
+  aspect-ratio: 3/4; cursor: pointer;
+}
+.collection-card img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.collection-card:hover img { transform: scale(1.05); }
+.collection-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(26,26,26,0.75) 0%, transparent 60%);
+  display: flex; flex-direction: column;
+  justify-content: flex-end; padding: 1.5rem;
+}
+.collection-title {
+  font-family: var(--serif); font-size: 1.3rem;
+  font-weight: 600; letter-spacing: 2px; color: var(--white);
+}
+.collection-count {
+  font-size: 0.65rem; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold);
+}
+/* ---- AWARDS STRIP ---- */
+.awards-strip {
+  background: var(--black); color: var(--white);
+  padding: 70px 5%; margin: 0;
+}
+.awards-strip .section-label { color: var(--gold); }
+.awards-strip .section-title { color: var(--white); margin-bottom: 3rem; }
+.awards-list { display: flex; flex-direction: column; gap: 0; }
+.award-item {
+  display: flex; align-items: center; gap: 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.award-year {
+  font-family: var(--serif); font-size: 1.8rem;
+  font-weight: 700; color: var(--gold);
+  min-width: 80px;
+}
+.award-info h3 {
+  font-family: var(--serif); font-size: 1.1rem;
+  font-weight: 600; color: var(--white); margin-bottom: 0.2rem;
+}
+.award-info p { font-size: 0.78rem; color: var(--gray); letter-spacing: 1px; }
+/* ---- QUOTE ---- */
+.quote-section {
+  background: var(--ivory); text-align: center;
+  padding: 80px 10%; margin: 0;
+}
+.big-quote {
+  font-family: var(--serif); font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 300; font-style: italic;
+  color: var(--charcoal); line-height: 1.7; margin-bottom: 1.5rem;
+}
+.quote-attr {
+  font-family: var(--sans); font-size: 0.72rem;
+  letter-spacing: 3px; text-transform: uppercase; color: var(--gold);
+}
+/* ---- REVEAL ANIMATION ---- */
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+/* ---- RESPONSIVE ---- */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; height: auto; }
+  .hero-right { height: 50vh; }
+  .about-strip { grid-template-columns: 1fr; }
+  .about-strip-img { height: 350px; }
+  .collections-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .collections-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1.2rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html" class="nav-logo">RAKHI <span>PODDAR</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-est">EST. 2009 · DEVTANU ARTS</p>
+    <span class="hero-name-main">RAKHI</span>
+    <span class="hero-name-last">PODDAR</span>
+    <div class="hero-rule"></div>
+    <p class="hero-subtitle">Contemporary Artist · New Delhi, India</p>
+    <p class="hero-tags">Sufi · Spiritual · Portraiture · Equine · Floral</p>
+    <div class="hero-stats">
+      <div><span class="stat-num">70+</span><span class="stat-label">Artworks</span></div>
+      <div><span class="stat-num">10+</span><span class="stat-label">Awards</span></div>
+      <div><span class="stat-num">16+</span><span class="stat-label">Years</span></div>
+    </div>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <a href="gallery.html" class="btn-gold">View Gallery</a>
+      <a href="contact.html" class="btn-dark">Get in Touch</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="images/artist-cover.jpg" alt="Rakhi Poddar — Contemporary Artist at work">
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <span class="marquee-text">
+    IIW She Inspires Award 2026 — Houses of Parliament, UK &nbsp;·&nbsp;
+    Savvy Excellence Award 2017 — Mumbai &nbsp;·&nbsp;
+    Society Achiever Award 2025 &nbsp;·&nbsp;
+    Kala Gaurav Award 2018 &nbsp;·&nbsp;
+    Featured in Mail Today &nbsp;·&nbsp;
+    Devtanu Arts — New Delhi, India &nbsp;·&nbsp;
+    70+ Original Artworks &nbsp;·&nbsp;
+    IIW She Inspires Award 2026 — Houses of Parliament, UK &nbsp;·&nbsp;
+  </span>
+</div>
+
+<!-- ABOUT STRIP -->
+<div class="about-strip">
+  <div class="about-strip-img">
+    <img src="images/artist-studio.jpg" alt="Rakhi Poddar in her studio">
+  </div>
+  <div class="about-strip-text">
+    <p class="section-label reveal">About the Artist</p>
+    <div class="gold-rule-short reveal"></div>
+    <h2 class="section-title reveal" style="margin-bottom:1.5rem;">A Voice in<br>Contemporary Art</h2>
+    <p class="reveal">Rakhi Poddar is a celebrated contemporary artist whose creative journey spans over sixteen years of artistic mastery. As Founder of Devtanu Arts, she has established herself as a significant voice in both Indian and international art worlds.</p>
+    <p class="reveal" style="margin-top:1rem;">Her distinctive artistic language weaves together spirituality, emotion, and cultural richness — expressed through oil paintings, watercolours, charcoal studies, and mixed-media explorations.</p>
+    <div style="margin-top:2rem;" class="reveal">
+      <a href="about.html" class="btn-gold">Read Full Bio</a>
+    </div>
+  </div>
+</div>
+
+<!-- COLLECTIONS -->
+<div class="collections">
+  <p class="section-label reveal">Selected Works</p>
+  <div class="gold-rule-short reveal"></div>
+  <h2 class="section-title reveal">Collections</h2>
+  <div class="collections-grid reveal">
+    <div class="collection-card">
+      <img src="images/gallery/sufi-1.jpg" alt="Sufi Series">
+      <div class="collection-overlay">
+        <span class="collection-title">Sufi Series</span>
+        <span class="collection-count">4 Works</span>
+      </div>
+    </div>
+    <div class="collection-card">
+      <img src="images/gallery/spiritual-1.jpg" alt="Spiritual & Sacred">
+      <div class="collection-overlay">
+        <span class="collection-title">Spiritual & Sacred</span>
+        <span class="collection-count">4 Works</span>
+      </div>
+    </div>
+    <div class="collection-card">
+      <img src="images/gallery/faces-1.jpg" alt="Faces Collection">
+      <div class="collection-overlay">
+        <span class="collection-title">Faces Collection</span>
+        <span class="collection-count">6 Works</span>
+      </div>
+    </div>
+    <div class="collection-card">
+      <img src="images/gallery/equine-1.jpg" alt="Equine Series">
+      <div class="collection-overlay">
+        <span class="collection-title">Equine Series</span>
+        <span class="collection-count">5 Works</span>
+      </div>
+    </div>
+    <div class="collection-card">
+      <img src="images/gallery/floral-1.jpg" alt="Figurative & Floral">
+      <div class="collection-overlay">
+        <span class="collection-title">Figurative & Floral</span>
+        <span class="collection-count">4 Works</span>
+      </div>
+    </div>
+    <div class="collection-card">
+      <img src="images/gallery/charcoal-1.jpg" alt="Charcoal & Realism">
+      <div class="collection-overlay">
+        <span class="collection-title">Charcoal & Realism</span>
+        <span class="collection-count">4 Works</span>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:2.5rem;" class="reveal">
+    <a href="gallery.html" class="btn-gold">View Full Gallery</a>
+  </div>
+</div>
+
+<!-- AWARDS STRIP -->
+<div class="awards-strip">
+  <div style="max-width:1400px; margin:0 auto;">
+    <p class="section-label">Recognition</p>
+    <div class="gold-rule-short"></div>
+    <h2 class="section-title">Awards & Honours</h2>
+    <div class="awards-list">
+      <div class="award-item reveal">
+        <span class="award-year">2026</span>
+        <div class="award-info">
+          <h3>IIW She Inspires Awards — DD Special Award</h3>
+          <p>Houses of Parliament, United Kingdom · Global Excellence in Art</p>
+        </div>
+      </div>
+      <div class="award-item reveal">
+        <span class="award-year">2025</span>
+        <div class="award-info">
+          <h3>Society Achiever Award</h3>
+          <p>Outstanding Contribution to the World of Art · November 12, 2025</p>
+        </div>
+      </div>
+      <div class="award-item reveal">
+        <span class="award-year">2018</span>
+        <div class="award-info">
+          <h3>Kala Gaurav Award</h3>
+          <p>Presented by Rita Bahuguna · Award Council of India</p>
+        </div>
+      </div>
+      <div class="award-item reveal">
+        <span class="award-year">2017</span>
+        <div class="award-info">
+          <h3>Savvy Excellence Award, Mumbai</h3>
+          <p>Women Achiever · Remarkable Contributions to the World of Art</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2.5rem;">
+      <a href="awards.html" class="btn-gold">View All Awards</a>
+    </div>
+  </div>
+</div>
+
+<!-- QUOTE -->
+<div class="quote-section">
+  <p class="big-quote reveal">
+    "Art is not what you see, but what you make others see.<br>
+    My brush speaks the language of the soul — stories of devotion,<br>
+    love, and the eternal dance of the human spirit."
+  </p>
+  <p class="quote-attr reveal">— Rakhi Poddar · Founder, Devtanu Arts</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-name">RAKHI <span>PODDAR</span></p>
+  <div class="footer-rule"></div>
+  <p style="font-size:0.75rem; color:var(--gray); letter-spacing:2px;">CONTEMPORARY ARTIST · DEVTANU ARTS · NEW DELHI, INDIA</p>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="awards.html">Awards</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <p style="font-size:0.75rem; color:var(--gray); margin-top:0.5rem;">
+    📧 devtanuarts@gmail.com &nbsp;·&nbsp; 📷 @rakhi_devtanu
+  </p>
+  <p class="footer-copy">© 2026 Rakhi Poddar · Devtanu Arts · All Rights Reserved</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
